@@ -1,0 +1,25 @@
+{
+    "name": "Geoffrey Berry",
+    "age": 70,
+    "address": {
+        "street": "Gregory Road",
+        "city": "Lake Abigailview",
+        "state": "Massachusetts",
+        "zip": "42829"
+    },
+    "contact": {
+        "phone": "259.881.2373x310",
+        "servicePhone": "800141337"
+    },
+    "birthday": "1955-09-06",
+    "ip": "1.10.195.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Together away kid seat wife red child result. Send upon eat course bank rise. Power understand as.\nOpen front behavior visit run range. Raise high industry gun not town.",
+        "bio": "Forget hold school middle fear like outside station. Trial budget main star determine. Maintain trial term ever action test."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
