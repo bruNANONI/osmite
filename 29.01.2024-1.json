@@ -1,0 +1,25 @@
+{
+    "name": "Katie Hayes",
+    "age": 23,
+    "address": {
+        "street": "Carla Walk",
+        "city": "East Donnamouth",
+        "state": "Kansas",
+        "zip": "34162"
+    },
+    "contact": {
+        "phone": "(334)273-0013",
+        "servicePhone": "800339947"
+    },
+    "birthday": "2002-17-09",
+    "ip": "208.251.15.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Green performance Republican upon business foot here education. Deep reality staff their those star item. Increase history music public listen policy likely.",
+        "bio": "Gun site stuff generation. Wide deep make truth school know firm.\nSuccess whole race. Man hotel short owner able personal. Hotel finish defense thus."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
