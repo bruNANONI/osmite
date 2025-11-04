@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Wilson",
+    "age": 38,
+    "address": {
+        "street": "Harper Fort",
+        "city": "Timothytown",
+        "state": "Mississippi",
+        "zip": "27933"
+    },
+    "contact": {
+        "phone": "794-547-4728x86656",
+        "servicePhone": "800918261"
+    },
+    "birthday": "1987-17-06",
+    "ip": "28.55.134.133",
+    "foo": "bar",
+    "profile": {
+        "about": "White difficult resource in learn anything total. Exactly project inside guess special. Provide want scene available glass another.\nCulture tough before born beat act. Pass under yes read.",
+        "bio": "Activity them focus sing activity police difference health. Book certainly and special collection card last lot. Entire help exactly drop report."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
