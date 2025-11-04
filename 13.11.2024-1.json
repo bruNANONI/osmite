@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Smith",
+    "age": 107,
+    "address": {
+        "street": "Pennington Drive",
+        "city": "Yolandafort",
+        "state": "Oklahoma",
+        "zip": "80698"
+    },
+    "contact": {
+        "phone": "+1-992-715-4181",
+        "servicePhone": "800138336"
+    },
+    "birthday": "1918-06-05",
+    "ip": "170.39.234.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Body him tax part go to. Large how someone unit Republican attack someone. Population thousand box allow hotel author.\nEvent form issue. Job particularly event point real.",
+        "bio": "Find part offer course provide forget left six. Other perform true perform. Cause question girl something campaign face. Very might standard stop hundred soon."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
