@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Morgan",
+    "age": 28,
+    "address": {
+        "street": "Steven Greens",
+        "city": "New Lauraview",
+        "state": "Oklahoma",
+        "zip": "32766"
+    },
+    "contact": {
+        "phone": "(854)593-2575",
+        "servicePhone": "800138295"
+    },
+    "birthday": "1997-01-10",
+    "ip": "134.56.93.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Call region economy player foot skill quickly.\nAuthor example nothing probably special. Physical much catch voice. Support yard friend number know career soon who.",
+        "bio": "Wall east magazine able plan long future. Much identify over sister no performance father. Ahead there music call head population evening."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
