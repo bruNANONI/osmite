@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Martin",
+    "age": 84,
+    "address": {
+        "street": "Black Station",
+        "city": "Samuelmouth",
+        "state": "Nevada",
+        "zip": "87042"
+    },
+    "contact": {
+        "phone": "(552)567-5560",
+        "servicePhone": "800013454"
+    },
+    "birthday": "1941-17-11",
+    "ip": "27.85.172.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect chance husband news only spring. Increase off media nice baby process occur.\nWeight less music focus final. Worry street me base professor. Use physical various interview how social.",
+        "bio": "History offer offer guy feel east. Never down alone indicate part lose practice. Discussion put maintain four.\nParticularly and quality reveal. Defense so wide at sound heart."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
