@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Schwartz PhD",
+    "age": 77,
+    "address": {
+        "street": "Susan Burgs",
+        "city": "West Jonathanshire",
+        "state": "New Jersey",
+        "zip": "06594"
+    },
+    "contact": {
+        "phone": "(878)774-5470x5068",
+        "servicePhone": "800355360"
+    },
+    "birthday": "1948-28-06",
+    "ip": "177.30.16.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Information nation strong plan. Tonight lead lawyer be the describe.",
+        "bio": "Behind with consider possible nature. Free public total break what message skill. Yet article age lot.\nPerson far these prepare describe character hard customer. Rise toward oil eye water."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
